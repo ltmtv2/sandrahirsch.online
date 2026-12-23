@@ -83,7 +83,7 @@ export default function ModernHeroTestimHero({
  return (
   <section 
    className="relative overflow-hidden pt-[52px] md:pt-[68px] pb-8 md:pb-12 w-full bg-[#faf8f5] bg-top bg-no-repeat bg-[length:100%_auto]"
-   style={{ backgroundImage: "url('/images/66e326ae81edb_c202409souljourney-background_1.jpg')" }}
+   style={{ backgroundImage: "url('/images/66e326ae81edb_c202409journey-background_1.jpg')" }}
   >
    {/* 10% White Overlay */}
    <div className="absolute inset-0 bg-white/10 pointer-events-none z-0" />
@@ -147,7 +147,7 @@ export default function ModernHeroTestimHero({
          className="absolute inset-0 w-full h-full cursor-pointer flex items-center justify-center group"
          onClick={() => setPosterClicked(true)}
         >
-         <img src="/images/p202302soulplan-wistia-preload-3ubDcfAN.jpg"
+         <img src="/images/p202302analyse-wistia-preload-3ubDcfAN.jpg"
           alt="Video zur Analyse abspielen"
           className="absolute inset-0 w-full h-full object-cover transition-opacity duration-300 group-hover:opacity-90"
          />
@@ -179,24 +179,24 @@ export default function ModernHeroTestimHero({
       <div className="w-full mt-2 mb-[10px] space-y-[10px]">
         <div className="w-full overflow-hidden rounded-xl">
           <img 
-            src="/images/664f8508c5980_p202301soulplan-feedback-herchenhan-wl1xPsdv.png" 
-            alt="Kundenstimme Seelenplan 1" 
+            src="/images/664f8508c5980_p202301analyse-feedback-herchenhan-wl1xPsdv.png" 
+            alt="Kundenfeedback zur Analyse 1"
             className="w-full h-auto block rounded-xl"
             loading="lazy"
           />
         </div>
         <div className="w-full overflow-hidden rounded-xl">
           <img 
-            src="/images/644e0abe7e55a_p202301soulplan-feedback-rosesbackride1-D9-bnG0_.jpg" 
-            alt="Kundenstimme Seelenplan 2" 
+            src="/images/644e0abe7e55a_p202301analyse-feedback-rosesbackride1-D9-bnG0_.jpg" 
+            alt="Kundenfeedback zur Analyse 2"
             className="w-full h-auto block rounded-xl"
             loading="lazy"
           />
         </div>
         <div className="w-full overflow-hidden rounded-xl">
           <img 
-            src="/images/64e2b9eaaf7ab_p202302soulread-testimonial-sabrina1-tLPcv7h_.jpg" 
-            alt="Kundenstimme Seelenplan 3" 
+            src="/images/64e2b9eaaf7ab_p202302reading-testimonial-sabrina1-tLPcv7h_.jpg" 
+            alt="Kundenfeedback zur Analyse 3"
             className="w-full h-auto block rounded-xl"
             loading="lazy"
           />
@@ -257,7 +257,7 @@ export default function ModernHeroTestimHero({
       {/* Product Mockup */}
       <div className="w-full max-w-[450px] sm:max-w-[520px] lg:max-w-[620px] flex items-center justify-center mb-0 relative z-0 mt-[20px] sm:mt-[10px] lg:mt-0 pt-2 sm:pt-0">
        <img 
-        src="/images/661cd99d29744_p202302soulplan-ebook-03-mockup3-sandra-hirsch-DcjGv6NS.png" 
+        src="/images/661cd99d29744_p202302analyse-ebook-03-mockup3-sandra-hirsch-DcjGv6NS.png" 
         alt="Mockup der Analyse" 
         className="w-full h-auto drop-shadow-2xl scale-100 sm:scale-100 transform origin-bottom" 
        />

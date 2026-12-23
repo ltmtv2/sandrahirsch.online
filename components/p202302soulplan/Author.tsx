@@ -95,7 +95,7 @@ const Author: React.FC = () => {
 
               {/* --- Embedded Image in-between (Simple, clean, blog-style - NOT inside a tile/card) --- */}
               <img 
-                src="/images/p202302soulplan-about-sandra-hirsch.png" 
+                src="/images/p202302analyse-about-sandra-hirsch.png" 
                 alt="Sandra" 
                 width={800}
                 height={533}
@@ -143,7 +143,7 @@ const Author: React.FC = () => {
               {/* Signature Image */}
               <div className="pt-4">
                 <img 
-                  src="/images/68a177f845ab4_p202302soulplan-unterschrift-sandra-hirsch-202508-400px-CtnqCEDN.png" 
+                  src="/images/68a177f845ab4_p202302analyse-unterschrift-sandra-hirsch-202508-400px-CtnqCEDN.png" 
                   alt="Sandra Hirsch Unterschrift" 
                   width={400}
                   height={142}

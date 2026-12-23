@@ -42,7 +42,7 @@ export default function StickyOfferBar({ isSylvia: isSylviaProp, isStefan: isSte
           transition={{ duration: 0.8, ease: [0.22, 1, 0.36, 1] }}
           className="fixed top-0 left-0 w-full bg-[#735fad] bg-no-repeat bg-left border-b border-[#735fad] text-white z-50 shadow-[0_10px_30px_rgba(0,0,0,0.15)]"
           style={{ 
-            backgroundImage: "url('/images/p202301soulplan-stickybar-strip-sandra-DSC00251.jpg')", 
+            backgroundImage: "url('/images/p202301analyse-stickybar-strip-sandra-DSC00251.jpg')", 
             backgroundSize: 'auto 100%', 
             backgroundPosition: 'left center', 
             backgroundRepeat: 'no-repeat' 
