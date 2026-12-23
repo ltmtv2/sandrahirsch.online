@@ -1,0 +1,24 @@
+export const GTM_CONTAINER_ID = 'GTM-K9FDRLT';
+
+export function normalizePath(pathname: string): string {
+  return pathname.toLowerCase().replace(/\/+$/, '') || '/';
+}
+
+/** Homepage "/" only on seelenplan.me. */
+export function isStartseitePath(pathname: string): boolean {
+  const clean = normalizePath(pathname);
+  return clean === '/' || clean === '/index.html' || clean === '/index.php';
+}
+
+/** Production hosts for seelenplan.me ONLY. */
+export function isProductionHost(hostname: string): boolean {
+  const host = hostname.toLowerCase();
+  return host === 'seelenplan.me' || host === 'www.seelenplan.me';
+}
+
+export function pushToDataLayer(payload: Record<string, unknown>): void {
+  if (typeof window === 'undefined') return;
+  const w = window as unknown as { dataLayer?: Record<string, unknown>[] };
+  w.dataLayer = w.dataLayer || [];
+  w.dataLayer.push(payload);
+}

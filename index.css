@@ -1,0 +1,118 @@
+@import "tailwindcss";
+
+@theme {
+  --color-baby-blue: #f6f9fc;
+  --color-phase1-50: #eff6ff;
+  --color-phase1-100: #dbeafe;
+  --color-phase1-400: #60a5fa;
+  --color-phase1-500: #3b82f6;
+  --color-phase1-600: #2563eb;
+  --color-phase1-900: #1e3a8a;
+  
+  --color-phase2-50: #f0fdf4;
+  --color-phase2-100: #dcfce7;
+  --color-phase2-200: #bbf7d0;
+  --color-phase2-400: #4ade80;
+  --color-phase2-500: #22c55e;
+  --color-phase2-600: #16a34a;
+  --color-phase2-700: #15803d;
+  --color-phase2-900: #14532d;
+  
+  --color-phase3-50: #fffbeb;
+  --color-phase3-100: #fef3c7;
+  --color-phase3-400: #fbbf24;
+  --color-phase3-500: #f59e0b;
+  --color-phase3-600: #d97706;
+  --color-phase3-900: #78350f;
+
+  --font-sans: 'Inter', sans-serif;
+  --font-serif: 'Playfair Display', 'Merriweather', serif;
+  
+  --animate-fade-in: fadeIn 1s ease-out forwards;
+  --animate-spin-slow: spin 3s linear infinite;
+
+  @keyframes fadeIn {
+    0% { opacity: 0; transform: translateY(10px); }
+    100% { opacity: 1; transform: translateY(0); }
+  }
+}
+
+@layer utilities {
+  .btn-primary {
+    @apply inline-flex items-center justify-center text-center rounded-xl px-8 py-4 font-bold transition-all shadow-md hover:scale-[1.02] active:scale-95 bg-[#fdd13b] text-slate-900 hover:bg-[#fbd652];
+  }
+  
+  .hide-scrollbar {
+    -ms-overflow-style: none; /* IE and Edge */
+    scrollbar-width: none; /* Firefox */
+  }
+  .hide-scrollbar::-webkit-scrollbar {
+    display: none; /* Chrome, Safari and Opera */
+  }
+}
+
+.datenschutz-body {
+  color: #334155;
+  line-height: 1.75;
+}
+.datenschutz-body h2 {
+  font-family: 'Playfair Display', 'Merriweather', serif;
+  font-size: 1.5rem;
+  line-height: 2rem;
+  font-weight: 600;
+  color: #0f172a;
+  margin-top: 3rem;
+  margin-bottom: 1rem;
+  padding-top: 1.75rem;
+  border-top: 1px solid #e2e8f0;
+}
+.datenschutz-body h3 {
+  font-size: 1.15rem;
+  line-height: 1.75rem;
+  font-weight: 600;
+  color: #0f172a;
+  margin-top: 2rem;
+  margin-bottom: 0.75rem;
+}
+.datenschutz-body h4 {
+  font-size: 1rem;
+  line-height: 1.5rem;
+  font-weight: 600;
+  color: #1e293b;
+  margin-top: 1.5rem;
+  margin-bottom: 0.5rem;
+}
+.datenschutz-body p {
+  margin-top: 0.75rem;
+  margin-bottom: 0.75rem;
+}
+.datenschutz-body ul {
+  list-style-type: disc;
+  padding-left: 1.5rem;
+  margin-top: 0.75rem;
+  margin-bottom: 0.75rem;
+}
+.datenschutz-body ol {
+  list-style-type: decimal;
+  padding-left: 1.5rem;
+  margin-top: 0.75rem;
+  margin-bottom: 0.75rem;
+}
+.datenschutz-body li {
+  margin-top: 0.35rem;
+  margin-bottom: 0.35rem;
+}
+.datenschutz-body a {
+  color: #7e22ce;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+  word-break: break-all;
+  transition: color 150ms ease;
+}
+.datenschutz-body a:hover {
+  color: #581c87;
+}
+.datenschutz-body strong {
+  font-weight: 600;
+  color: #0f172a;
+}
