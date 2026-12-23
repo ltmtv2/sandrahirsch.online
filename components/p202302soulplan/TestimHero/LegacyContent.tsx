@@ -219,7 +219,7 @@ export function LegacyMethodik() {
                <div className="pt-8 border-t border-slate-200 mt-8 space-y-4">
                  <h4 className="font-bold text-slate-800 mb-2 mt-6">Woher kommt die Methode?</h4>
                  <p>
-                    Die Methode deutet Buchstaben als Zahlen. Ihre Grundlage ist das hebräische Alphabet mit 22 Buchstaben. Der Amerikaner Frank Alper (1930–2007) hat daraus ein System entwickelt. Der Brite Blue Marsden hat es zur heutigen Methode ausgebaut. Sandra arbeitet nach Blue Marsden.
+                    Die Methode deutet Buchstaben als Zahlen. Ihre Grundlage ist das hebräische Alphabet mit 22 Buchstaben. Frank Alper (1930–2007) und Blue Marsden sind die Schöpfer dieser Methodik. Sandra arbeitet nach Blue Marsden.
                  </p>
                </div>
             </div>
