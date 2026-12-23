@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="de" class="scroll-smooth">
+<head>
+    <!-- Ultra-early Global Error Shield & Third-Party Protection (Must execute first in head) -->
+    <script>
+      (function() {
+        for (var i = 0; i <= 100; i++) {
+          (function(key) {
+            var currentFn = function() {};
+            try {
+              Object.defineProperty(window, key, {
+                configurable: false,
+                enumerable: true,
+                get: function() { return currentFn; },
+                set: function(fn) {
+                  if (typeof fn === 'function') {
+                    currentFn = function() {
+                      try {
+                        return fn.apply(this, arguments);
+                      } catch (e) {}
+                    };
+                  }
+                }
+              });
+            } catch (e) {
+              window[key] = currentFn;
+            }
+          })('__wrap_jsonp_response_' + i);
+        }
+
+        var originalJsonParse = JSON.parse;
+        JSON.parse = function(text, reviver) {
+          if (text === '' || text === null || text === undefined) {
+            return null;
+          }
+          try {
+            return originalJsonParse.apply(this, arguments);
+          } catch (err) {
+            var stack = (err && err.stack) ? String(err.stack) : '';
+            if (stack.includes('digistore') || stack.includes('checkout-ds24')) {
+              return null;
+            }
+            throw err;
+          }
+        };
+
+        if (!window.dataLayer) window.dataLayer = [];
+        window.oaiq = window.oaiq || function() {};
+        window.digistorePromocode = window.digistorePromocode || function() {};
+
+        function isSuppressedError(msg, src) {
+          var m = String(msg || '').toLowerCase();
+          var s = String(src || '').toLowerCase();
+          return (
+            m === 'script error.' ||
+            m === 'script error' ||
+            m.includes('__wrap_jsonp') ||
+            m.includes('unexpected end of json') ||
+            m.includes('resizeobserver loop') ||
+            s.includes('digistore') ||
+            s.includes('checkout-ds24')
+          );
+        }
+
+        window.onerror = function(message, source) {
+          if (!message || isSuppressedError(message, source)) return true;
+          return false;
+        };
+
+        window.addEventListener('error', function(e) {
+          if (!e) return;
+          var msg = String(e.message || (e.error && e.error.message) || '').toLowerCase();
+          var src = String(e.filename || (e.target && (e.target.src || e.target.href)) || '').toLowerCase();
+          if (isSuppressedError(msg, src)) {
+            if (e.preventDefault) e.preventDefault();
+            if (e.stopPropagation) e.stopPropagation();
+            if (e.stopImmediatePropagation) e.stopImmediatePropagation();
+            return true;
+          }
+        }, true);
+
+        window.addEventListener('unhandledrejection', function(e) {
+          if (!e) return;
+          var reason = e.reason ? String(e.reason.message || e.reason) : '';
+          if (isSuppressedError(reason, '') || reason.toLowerCase().includes('failed to fetch')) {
+            if (e.preventDefault) e.preventDefault();
+          }
+        });
+      })();
+    </script>
+
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Adamina&family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Karla:ital,wght@0,400;0,500;0,700;1,400&family=JetBrains+Mono:wght@500;700&display=swap">
+
+    <!-- GTM-K9FDRLT ONLY on sandrahirsch.online (+www). No second Facebook Pixel in code. -->
+    <script>
+      (function() {
+        try {
+          var host = window.location.hostname.toLowerCase();
+          var isProduction = ['sandrahirsch.online','www.sandrahirsch.online'].indexOf(host) !== -1;
+          if (!isProduction) return;
+
+          function loadGtm() {
+            try {
+              if (document.querySelector('script[src*="googletagmanager.com/gtm.js?id=GTM-K9FDRLT"]')) return;
+              window.dataLayer = window.dataLayer || [];
+              window.dataLayer.push({ 'gtm.start': new Date().getTime(), event: 'gtm.js' });
+              var j = document.createElement('script');
+              j.async = true;
+              j.src = 'https://www.googletagmanager.com/gtm.js?id=GTM-K9FDRLT';
+              j.onerror = function() { console.warn('[GTM] Script could not be loaded.'); };
+              document.head.appendChild(j);
+            } catch (err) {
+              console.warn('[GTM Init Warning]:', err);
+            }
+          }
+
+          function schedule() {
+            if (typeof window.requestIdleCallback === 'function') {
+              window.requestIdleCallback(loadGtm, { timeout: 2500 });
+            } else {
+              setTimeout(loadGtm, 1);
+            }
+          }
+
+          if (document.readyState === 'complete') schedule();
+          else window.addEventListener('load', schedule);
+        } catch (err) {
+          console.warn('[GTM Init Warning]:', err);
+        }
+      })();
+    </script>
+
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Deutung deines Geburtsnamens zur Selbstreflexion – Sandra Hirsch</title>
+    <link rel="canonical" href="https://sandrahirsch.online/" />
+    <meta name="title" content="Deutung deines Geburtsnamens zur Selbstreflexion – Sandra Hirsch" />
+    <meta property="og:title" content="Deutung deines Geburtsnamens zur Selbstreflexion – Sandra Hirsch" />
+    <meta name="description" content="Schriftliche Deutung deines Geburtsnamens zur Selbstreflexion. Als PDF per E-Mail binnen 24 Stunden. Mit Geld-zurück-Garantie." />
+    <meta property="og:description" content="Schriftliche Deutung deines Geburtsnamens zur Selbstreflexion. Als PDF per E-Mail binnen 24 Stunden. Mit Geld-zurück-Garantie." />
+    <meta name="keywords" content="Seelenplan, Sandra Hirsch, Seelenplan Report, Geburtsname Deutung, Selbstreflexion, The ME Method" />
+    <meta name="author" content="Sandra Hirsch, Georg Martinka" />
+    <meta property="og:url" content="https://sandrahirsch.online/" />
+    <meta property="og:site_name" content="Seelenplan" />
+    <meta property="og:locale" content="de_DE" />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Deutung deines Geburtsnamens zur Selbstreflexion – Sandra Hirsch" />
+    <meta name="twitter:description" content="Schriftliche Deutung deines Geburtsnamens zur Selbstreflexion. Als PDF per E-Mail binnen 24 Stunden. Mit Geld-zurück-Garantie." />
+    <meta name="twitter:image" content="https://sandrahirsch.online/images/og-seelenplan-buch-1200x630.jpg" />
+    <meta name="twitter:image:alt" content="Seelenplan-Buch von Sandra Hirsch" />
+    <meta property="og:image" content="https://sandrahirsch.online/images/og-seelenplan-buch-1200x630.jpg" id="social-image" />
+    <meta property="og:image:secure_url" content="https://sandrahirsch.online/images/og-seelenplan-buch-1200x630.jpg" />
+    <meta property="og:image:type" content="image/jpeg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Seelenplan-Buch von Sandra Hirsch" />
+    <meta name="robots" content="index, follow" />
+    <link rel="shortcut icon" href="/images/ycofekzcsyibqzx3zzja-memethod-logo-blog-small.png" />
+    <link rel="apple-touch-icon" href="/images/ycofekzcsyibqzx3zzja-memethod-logo-blog-small.png" />
+
+    <style>
+      /* Primer-inspired Grid Background */
+      .primer-grid {
+        background-image:
+          linear-gradient(to right, #f1f5f9 1px, transparent 1px),
+          linear-gradient(to bottom, #f1f5f9 1px, transparent 1px);
+        background-size: 40px 40px;
+      }
+    </style>
+
+    <link rel="preload" href="/images/661cd99d29744_p202302soulplan-ebook-03-mockup3-sandra-hirsch-DcjGv6NS.png" as="image" fetchpriority="high" />
+    <link rel="preload" href="/images/68a177f845ab4_p202302soulplan-unterschrift-sandra-hirsch-202508-400px-CtnqCEDN.png" as="image" fetchpriority="high" />
+    <link rel="preconnect" href="https://www.googletagmanager.com" />
+</head>
+<body class="bg-white text-slate-900 antialiased selection:bg-phase2-100 selection:text-phase2-900 font-sans primer-grid">
+    <div id="root"></div>
+    <script type="module" src="/index.tsx"></script>
+</body>
+</html>
