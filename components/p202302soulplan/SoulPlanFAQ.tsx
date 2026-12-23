@@ -40,20 +40,16 @@ const SoulPlanFAQ: React.FC = () => {
       a: "Ja, die Zahlenpaare sind gleich. Trotzdem seid ihr zwei verschiedene Menschen. Kindheit, Umfeld und Entscheidungen prägen dich. Der Report ist eine Vorlage zum Nachdenken, keine Beschreibung deiner ganzen Persönlichkeit." 
     },
     { 
-      q: "Was ist der Unterschied zwischen einem Seelenplan Reading und einem persönlich erstellen Horoskops", 
-      a: "Der Seelenplan nutzt nur deinen Geburtsnamen. Ein Horoskop nutzt Datum, Uhrzeit und Ort deiner Geburt." 
-    },
-    { 
       q: "Ich wurde adoptiert und habe nun einen anderen Namen", 
       a: "Es zählt der Name aus deiner ursprünglichen Geburtsurkunde. Kennst du ihn nicht, schreib vor dem Kauf an support@me.jetzt." 
     },
     { 
-      q: "Ab welchem Alter kann kann man einen Seelenplan Report / Reading buchen?", 
+      q: "Ab welchem Alter kann kann man einen Seelenplan Report / eine Auswertung buchen?", 
       a: (
         <>
-          Ein Seelenplan Report und Reading ist in der Regel für Erwachsene gedacht, die bereits eine gewisse Reife und Selbstreflexion erreicht haben. Es gibt kein bestimmtes Alter, ab dem ein Seelenplan Report / Reading empfohlen wird oder nicht empfohlen wird, da jeder Mensch individuell ist und unterschiedliche Bedürfnisse hat.<br /><br />
+          Ein Seelenplan Report und eine Auswertung sind in der Regel für Erwachsene gedacht, die bereits eine gewisse Reife und Selbstreflexion erreicht haben. Es gibt kein bestimmtes Alter, ab dem ein Seelenplan Report / eine Auswertung empfohlen wird oder nicht empfohlen wird, da jeder Mensch individuell ist und unterschiedliche Bedürfnisse hat.<br /><br />
           Jedoch sollten Personen, die sich für den Seelenplan interessieren, in der Lage sein, sich auf den Prozess einzulassen und bereit sein, sich mit ihren Lebenserfahrungen auseinanderzusetzen. Es kann daher sinnvoll sein, erst ab einem gewissen Alter ein Seelenplan anzufordern, um eine ausreichende Reife und Lebenserfahrung zu haben, um den Prozess vollständig zu verstehen und davon zu profitieren.<br /><br />
-          In der Regel empfehlen ich ein Seelenplan Reading für Erwachsene ab einem Alter von 18 Jahren oder älter. Wenn jedoch ein Jugendlicher oder ein Kind ein Seelenplan Reading wünscht, kann dies natürlich gerne stattfinden.
+          In der Regel empfehlen ich eine Seelenplan Auswertung für Erwachsene ab einem Alter von 18 Jahren oder älter. Wenn jedoch ein Jugendlicher oder ein Kind eine Seelenplan Auswertung wünscht, kann dies natürlich gerne stattfinden.
         </>
       ) 
     },

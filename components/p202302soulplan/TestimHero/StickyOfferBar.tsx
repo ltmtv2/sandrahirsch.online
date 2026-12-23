@@ -68,9 +68,9 @@ export default function StickyOfferBar({ isSylvia: isSylviaProp, isStefan: isSte
                 </>
               ) : (
                 <>
-                  <span className="hidden sm:inline text-white">🎉 1.000 Readings Jubiläum! Spare heute 40€.</span>
+                  <span className="hidden sm:inline text-white">🎉 1.000 Auswertungen Jubiläum! Spare heute 40€.</span>
                   <span className="flex flex-col sm:hidden text-right leading-tight pb-0.5 text-[10px] text-white font-normal">
-                    <span>1.000 Readings Jubiläum!</span>
+                    <span>1.000 Auswertungen Jubiläum!</span>
                     <span>🎉 Spare heute 40€</span>
                   </span>
                 </>
