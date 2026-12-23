@@ -38,7 +38,7 @@ export function LegacyHero() {
           </h1>
 
           <img 
-            src="/images/68a177f845ab4_p202302soulplan-unterschrift-sandra-hirsch-202508-400px-CtnqCEDN.png" 
+            src="/images/68a177f845ab4_p202302analyse-unterschrift-sandra-hirsch-202508-400px-CtnqCEDN.png" 
             alt="Sandra Hirsch Signature"
             width={400}
             height={142}
@@ -48,7 +48,7 @@ export function LegacyHero() {
           <div className="flex flex-col md:flex-row items-center justify-center gap-10 md:gap-16">
             <div className="relative">
               <img 
-                src="/images/661cd99d29744_p202302soulplan-ebook-03-mockup3-sandra-hirsch-DcjGv6NS.png" 
+                src="/images/661cd99d29744_p202302analyse-ebook-03-mockup3-sandra-hirsch-DcjGv6NS.png" 
                 alt="Vorschau der Analyse" 
                 width={500}
                 height={379}
@@ -90,9 +90,9 @@ export function LegacyHero() {
 }
 
 const HERO_EXCLUDED_TESTIMONIALS = [
-  "/images/664f8508c5980_p202301soulplan-feedback-herchenhan-wl1xPsdv.png",
-  "/images/644e0abe7e55a_p202301soulplan-feedback-rosesbackride1-D9-bnG0_.jpg",
-  "/images/64e2b9eaaf7ab_p202302soulread-testimonial-sabrina1-tLPcv7h_.jpg",
+  "/images/664f8508c5980_p202301analyse-feedback-herchenhan-wl1xPsdv.png",
+  "/images/644e0abe7e55a_p202301analyse-feedback-rosesbackride1-D9-bnG0_.jpg",
+  "/images/64e2b9eaaf7ab_p202302reading-testimonial-sabrina1-tLPcv7h_.jpg",
   ...PRE_TESTIMONIAL_IMAGES
 ];
 
@@ -129,11 +129,11 @@ export function LegacyTestimonials() {
                   <div className="break-inside-avoid mb-6 w-full inline-block">
                      <img loading="lazy"   
                         src={img} 
-                        alt={img.includes('seelenplan-report-erfahrung-doris-l') ? "Seelenplan-Report Erfahrung von Doris L." : img.includes('seelenplan-report-erfahrung-nicole-s') ? "Seelenplan-Report Erfahrung von Nicole S." : img.includes('romana-mudretzkyj') ? "Facebook-Kommentar von Romana Mudretzkyj zum Seelenplan" : img.includes('renata-foehn') ? "Seelenplan Report Erfahrung von Renata Föhn" : img.includes('amely-friedenstaube') ? "Facebook-Kommentar von Amely Friedenstaube zum Seelenplan" : img.includes('isabelle-hetzler') ? "Facebook-Kommentar von Isabelle Hetzler zum Seelenplan" : img.includes('beate-m') ? "Seelenplan Report Erfahrung von Beate M." : img.includes('leandra') ? "Facebook-Kommentar von Leandra Schmetterling zum Seelenplan" : `Testimonial Feedback ${i + 1}`}
+                        alt={img.includes('analyse-report-erfahrung-doris-l') ? "Analyse-Report Erfahrung von Doris L." : img.includes('analyse-report-erfahrung-nicole-s') ? "Analyse-Report Erfahrung von Nicole S." : img.includes('romana-mudretzkyj') ? "Facebook-Kommentar von Romana Mudretzkyj zur Analyse" : img.includes('renata-foehn') ? "Analyse Report Erfahrung von Renata Föhn" : img.includes('amely-friedenstaube') ? "Facebook-Kommentar von Amely Friedenstaube zur Analyse" : img.includes('isabelle-hetzler') ? "Facebook-Kommentar von Isabelle Hetzler zur Analyse" : img.includes('beate-m') ? "Analyse Report Erfahrung von Beate M." : img.includes('leandra') ? "Facebook-Kommentar von Leandra Schmetterling zur Analyse" : `Testimonial Feedback ${i + 1}`}
                         className="w-full h-auto block" 
                      />
                   </div>
-                  {img.includes('seelenplan-report-erfahrung-nicole-s') ? <SeelenplanAnonymQuote /> : null}
+                  {img.includes('analyse-report-erfahrung-nicole-s') ? <SeelenplanAnonymQuote /> : null}
                   </React.Fragment>
                ))}
             </div>

@@ -5,17 +5,17 @@ interface PreTestimonialProps {
 }
 
 export const PRE_TESTIMONIAL_IMAGES = [
-   "/images/6adc641e1a348_p202302soulplan-feedback-leandra-schmetterling.jpg",
-   "/images/696f79b55b384_p202302soulplan-feedback-lotti-Dkm9R9tn.jpg",
-   "/images/6a1925991c367_p202302soulplan-feedback-stelzer-CG8khSIm.jpg",
-   "/images/694006db8df87_p202302soulplan-feedback-astrid-BCc_0nno.jpg",
-   "/images/68f1cd878aaa4_p202302soulplan-testimonial-gabrieleb-CAHl0uSX.jpg",
-   "/images/a9d687aa8b697_p202302soulplan-feedback-karin-buchs.jpg",
-   "/images/67d39c74d97fb_p202301soulplan-feedback-sandra-rohrer1-edit-HuUFbeUQ.jpg",
-   "/images/p202302soulplan-feedback-prihoda.jpg",
-   "/images/6936b4851314f_p202302soulplan-feedback-mueller-DlnorUZV.jpg",
-   "/images/68f772462d755_p202302soulplan-testimonial-ivanka-D-_kU4T5.jpg",
-   "/images/6a0514c635bd1_p202302soulplan-feedback-anne-kristin-EYqJtKfQ.jpg"
+   "/images/6adc641e1a348_p202302analyse-feedback-leandra-schmetterling.jpg",
+   "/images/696f79b55b384_p202302analyse-feedback-lotti-Dkm9R9tn.jpg",
+   "/images/6a1925991c367_p202302analyse-feedback-stelzer-CG8khSIm.jpg",
+   "/images/694006db8df87_p202302analyse-feedback-astrid-BCc_0nno.jpg",
+   "/images/68f1cd878aaa4_p202302analyse-testimonial-gabrieleb-CAHl0uSX.jpg",
+   "/images/a9d687aa8b697_p202302analyse-feedback-karin-buchs.jpg",
+   "/images/67d39c74d97fb_p202301analyse-feedback-sandra-rohrer1-edit-HuUFbeUQ.jpg",
+   "/images/p202302analyse-feedback-prihoda.jpg",
+   "/images/6936b4851314f_p202302analyse-feedback-mueller-DlnorUZV.jpg",
+   "/images/68f772462d755_p202302analyse-testimonial-ivanka-D-_kU4T5.jpg",
+   "/images/6a0514c635bd1_p202302analyse-feedback-anne-kristin-EYqJtKfQ.jpg"
 ];
 
 const PreTestimonial: React.FC<PreTestimonialProps> = ({ excludeImages = [] }) => {
@@ -38,7 +38,7 @@ const PreTestimonial: React.FC<PreTestimonialProps> = ({ excludeImages = [] }) =
                      <div key={idx} className="break-inside-avoid mb-6 w-full inline-block">
                         <img loading="lazy"   
                            src={src} 
-                           alt={src.includes('karin-buchs') ? "Feedback Karin Buchs zum Seelenplan-Report" : src.includes('leandra') ? "Facebook-Kommentar von Leandra Schmetterling zum Seelenplan" : "Kundenfeedback"} 
+                           alt={src.includes('karin-buchs') ? "Feedback Karin Buchs zum Analyse-Report" : src.includes('leandra') ? "Facebook-Kommentar von Leandra Schmetterling zur Analyse" : "Kundenfeedback"}
                            className="w-full h-auto block"
                         />
                      </div>

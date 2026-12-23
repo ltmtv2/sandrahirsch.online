@@ -31,9 +31,9 @@ const SectionMarker: React.FC<{ id: string | number; name: string; children: Rea
 );
 
 const EXCLUDED_HERO_TESTIMONIALS = [
-  "/images/664f8508c5980_p202301soulplan-feedback-herchenhan-wl1xPsdv.png",
-  "/images/644e0abe7e55a_p202301soulplan-feedback-rosesbackride1-D9-bnG0_.jpg",
-  "/images/64e2b9eaaf7ab_p202302soulread-testimonial-sabrina1-tLPcv7h_.jpg"
+  "/images/664f8508c5980_p202301analyse-feedback-herchenhan-wl1xPsdv.png",
+  "/images/644e0abe7e55a_p202301analyse-feedback-rosesbackride1-D9-bnG0_.jpg",
+  "/images/64e2b9eaaf7ab_p202302reading-testimonial-sabrina1-tLPcv7h_.jpg"
 ];
 
 export default function PageTestimHero({ version }: { version?: string }) {

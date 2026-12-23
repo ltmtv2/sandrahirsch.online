@@ -11,7 +11,7 @@ const SoulPlanPhilosophy: React.FC = () => {
             <div className="relative rounded-2xl md:rounded-3xl overflow-hidden aspect-[4/3]">
               <img 
                 loading="lazy" 
-                src="/images/64f01f6d64824_p202301soulplan-portrait-of-a-man-and-woman-in-their-40ies-looking2-C-2Qvw5u.jpg"
+                src="/images/64f01f6d64824_p202301analyse-portrait-of-a-man-and-woman-in-their-40ies-looking2-C-2Qvw5u.jpg"
                 alt="Mann und Frau schauen reflektierend"
                 width={600}
                 height={450}
@@ -59,7 +59,7 @@ const SoulPlanPhilosophy: React.FC = () => {
           <div className="w-full lg:w-1/2">
             <div className="relative rounded-3xl overflow-hidden aspect-[4/3]">
               <img 
-                src="/images/64f0190152c5d_p202301soulplan-parents-loog-at-their-new-born1-CunR8wCA.jpg"
+                src="/images/64f0190152c5d_p202301analyse-parents-loog-at-their-new-born1-CunR8wCA.jpg"
                 alt="Eltern schauen ihr Neugeborenes an"
                 width={600}
                 height={450}
@@ -76,7 +76,7 @@ const SoulPlanPhilosophy: React.FC = () => {
           <div className="w-full lg:w-1/2">
             <div className="relative rounded-3xl overflow-hidden aspect-[4/3]">
               <img 
-                src="/images/64f03ccdd2aba_p202301soulplan-celestial-being-cosmic-epic1-DNnZZkwZ.jpg"
+                src="/images/64f03ccdd2aba_p202301analyse-celestial-being-cosmic-epic1-DNnZZkwZ.jpg"
                 alt="Aquarell einer Frau mit geschlossenen Augen in Violett und Rosa"
                 width={600}
                 height={450}

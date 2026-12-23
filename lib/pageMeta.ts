@@ -8,8 +8,8 @@ export type PageMeta = {
   ogImageAlt: string;
 };
 
-const OG_IMAGE = `${SITE_ORIGIN}/images/og-seelenplan-buch-1200x630.jpg`;
-const OG_IMAGE_ALT = 'Seelenplan-Buch von Sandra Hirsch';
+const OG_IMAGE = `${SITE_ORIGIN}/images/og-analyse-buch-1200x630.jpg`;
+const OG_IMAGE_ALT = 'Buch von Sandra Hirsch';
 
 export const PAGE_META: Record<AllowedPath, PageMeta> = {
   '/': {

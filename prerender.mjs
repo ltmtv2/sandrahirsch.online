@@ -5,7 +5,7 @@ import { pathToFileURL } from 'node:url';
 const DIST = path.resolve('dist');
 const SERVER_ENTRY = path.resolve('.ssr-build/entry-server.js');
 const SITE_ORIGIN = 'https://sandrahirsch.online';
-const OG_IMAGE = `${SITE_ORIGIN}/images/og-seelenplan-buch-1200x630.jpg`;
+const OG_IMAGE = `${SITE_ORIGIN}/images/og-analyse-buch-1200x630.jpg`;
 
 const ROUTES = [
   {

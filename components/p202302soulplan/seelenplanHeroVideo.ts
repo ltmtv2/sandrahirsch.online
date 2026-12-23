@@ -7,7 +7,7 @@ import { isStartseitePath } from '../../lib/gtm';
  * true  — mount the player on first paint. The embed sets no autoPlay
  *         parameter; playback is configured on the Wistia media.
  * false — restore the click-to-load poster
- *         (/images/p202302soulplan-wistia-preload-3ubDcfAN.jpg). That click
+ *         (/images/p202302analyse-wistia-preload-3ubDcfAN.jpg). That click
  *         still loads the player with autoPlay=true.
  */
 export const LOAD_SEELENPLAN_HERO_VIDEO_IMMEDIATELY = true;

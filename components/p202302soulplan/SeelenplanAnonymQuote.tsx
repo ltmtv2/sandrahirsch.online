@@ -27,8 +27,8 @@ export default function SeelenplanAnonymQuote({
     <div className={className}>
       <img
         loading="lazy"
-        src="/images/seelenplan-erfahrung-klientin.webp"
-        alt="Erfahrung einer Klientin mit dem Seelenplan"
+        src="/images/analyse-erfahrung-klientin.webp"
+        alt="Erfahrung einer Klientin mit der Analyse"
         className={imgClassName}
         width={width}
         height={height}
