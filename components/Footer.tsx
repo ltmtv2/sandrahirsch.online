@@ -27,14 +27,12 @@ const Footer: React.FC<FooterProps> = ({ version }) => {
         <p>© {new Date().getFullYear()} Metatron Media House LLP</p>
 
         <p>
-          <a
-            href="https://me.jetzt/partner"
-            target="_blank"
-            rel="noopener noreferrer"
+          <Link
+            to="/partner"
             className="underline hover:text-white transition-colors"
           >
             Partnerprogramm für Affiliates
-          </a>
+          </Link>
         </p>
 
         <div className="flex flex-wrap justify-center gap-4 pt-4 border-t border-slate-800">

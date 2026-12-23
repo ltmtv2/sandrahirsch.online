@@ -11,8 +11,6 @@ import App from './App';
 import { Analytics } from '@vercel/analytics/react';
 import './index.css';
 
-console.log("App version updated!");
-
 interface ErrorBoundaryProps {
   children: React.ReactNode;
 }
@@ -34,7 +32,7 @@ class ErrorBoundary extends React.Component<ErrorBoundaryProps, ErrorBoundarySta
   }
 
   componentDidCatch(error: Error, errorInfo: React.ErrorInfo) {
-    console.error("Uncaught React Error:", error, errorInfo);
+    console.error('Uncaught React Error:', error, errorInfo);
   }
 
   render() {
@@ -57,6 +55,15 @@ class ErrorBoundary extends React.Component<ErrorBoundaryProps, ErrorBoundarySta
   }
 }
 
+const tree = (
+  <React.StrictMode>
+    <ErrorBoundary>
+      <App />
+      <Analytics />
+    </ErrorBoundary>
+  </React.StrictMode>
+);
+
 const render = () => {
   const rootElement = document.getElementById('root');
   if (!rootElement) {
@@ -64,15 +71,13 @@ const render = () => {
     return;
   }
 
+  if (rootElement.hasChildNodes()) {
+    ReactDOM.hydrateRoot(rootElement, tree);
+    return;
+  }
+
   const root = ReactDOM.createRoot(rootElement);
-  root.render(
-    <React.StrictMode>
-      <ErrorBoundary>
-        <App />
-        <Analytics />
-      </ErrorBoundary>
-    </React.StrictMode>
-  );
+  root.render(tree);
 };
 
 if (document.readyState === 'loading') {

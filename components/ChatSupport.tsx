@@ -80,7 +80,7 @@ export default function ChatSupport({
 
           {/* Contact Form Support Card */}
           <a
-            href="https://me.jetzt/support"
+            href="/support"
             target="_blank"
             rel="noopener noreferrer"
             className="flex flex-col items-center p-6 bg-white rounded-2xl border border-slate-200 hover:border-blue-400 hover:shadow-lg transition-all duration-300 group cursor-pointer"

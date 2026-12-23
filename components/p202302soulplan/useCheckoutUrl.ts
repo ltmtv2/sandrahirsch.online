@@ -35,6 +35,8 @@ export function useCheckoutUrl(
   productIdOverride?: string
 ) {
   const [device, setDevice] = useState<'mbl' | 'tbl' | 'dsk'>('dsk');
+  const [clientReady, setClientReady] = useState(false);
+  const [clientSearch, setClientSearch] = useState('');
 
   useEffect(() => {
     if (typeof window === 'undefined') return;
@@ -45,6 +47,8 @@ export function useCheckoutUrl(
       else setDevice('dsk');
     };
     handleResize();
+    setClientSearch(window.location.search);
+    setClientReady(true);
     window.addEventListener('resize', handleResize);
     return () => window.removeEventListener('resize', handleResize);
   }, []);
@@ -59,8 +63,8 @@ export function useCheckoutUrl(
       targetParams.set('voucher', activeVoucher);
     }
 
-    if (typeof window !== 'undefined') {
-      applyInboundCheckoutParams(targetParams, window.location.search);
+    if (clientReady) {
+      applyInboundCheckoutParams(targetParams, clientSearch);
     }
 
     if (extraParams) {
@@ -71,7 +75,7 @@ export function useCheckoutUrl(
       });
     }
 
-    if (typeof window !== 'undefined') {
+    if (clientReady) {
       const heroVariant = getInitialHeroVariant();
       const trackingVersion = heroVariant || version;
 
@@ -102,5 +106,5 @@ export function useCheckoutUrl(
 
     const qs = targetParams.toString();
     return `https://www.checkout-ds24.com/product/${productId}${qs ? `?${qs}` : ''}`;
-  }, [sectionName, buttonText, device, voucherOverride, extraParams, productIdOverride]);
+  }, [sectionName, buttonText, device, voucherOverride, extraParams, productIdOverride, clientReady, clientSearch]);
 }

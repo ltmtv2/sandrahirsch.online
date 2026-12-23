@@ -10,4 +10,7 @@ export default defineConfig({
       '@': path.resolve(__dirname, '.'),
     },
   },
+  ssr: {
+    noExternal: ['react-router-dom', 'react-router', '@remix-run/router'],
+  },
 });
