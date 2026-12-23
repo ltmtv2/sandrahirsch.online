@@ -28,7 +28,7 @@ const WorkLoveVideoSection: React.FC = () => {
             </h2>
             <div className="text-slate-700 font-light text-base sm:text-lg leading-relaxed sm:leading-loose">
               <p className="italic text-slate-700">
-                „Warum ich die Arbeit mit dem Seelenplan so sehr liebe, ist das Gefühl, anderen Menschen weiterhelfen zu können auf ganz unterschiedliche Fragen ihres Lebens. Gerade eben hatte ich ein wundervolles Gespräch mit einer Frau, die sehr an sich selbst gezweifelt hat und die Dinge zwar in sich fühlt und eigentlich weiß, so wie du wahrscheinlich auch, so wie wir alle, wir wissen es eigentlich. Aber manchmal braucht es einfach Unterstützung von außen und auch den sicheren Raum, um die Dinge klar auf den Punkt zu bringen und auch mal auszusprechen.“
+                „Warum ich die Arbeit mit der Analyse so sehr liebe, ist das Gefühl, anderen Menschen weiterhelfen zu können auf ganz unterschiedliche Fragen ihres Lebens. Gerade eben hatte ich ein wundervolles Gespräch mit einer Frau, die sehr an sich selbst gezweifelt hat und die Dinge zwar in sich fühlt und eigentlich weiß, so wie du wahrscheinlich auch, so wie wir alle, wir wissen es eigentlich. Aber manchmal braucht es einfach Unterstützung von außen und auch den sicheren Raum, um die Dinge klar auf den Punkt zu bringen und auch mal auszusprechen.“
               </p>
             </div>
             <div className="mt-5 pt-4 border-t border-purple-100/80 flex items-center justify-between">

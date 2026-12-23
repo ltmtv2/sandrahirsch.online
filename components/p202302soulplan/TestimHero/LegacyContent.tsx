@@ -34,7 +34,7 @@ export function LegacyHero() {
           </div>
 
           <h1 className="font-serif text-5xl md:text-6xl lg:text-[5rem] leading-[1.1] font-light tracking-tight text-purple-800 mb-8 max-w-4xl mx-auto">
-            Im Einklang mit dem eigenen Seelenplan zu leben öffnet die Tore zu Liebe, Lebensfreude und Erfüllung
+            Im Einklang mit der eigenen Analyse zu leben öffnet die Tore zu Liebe, Lebensfreude und Erfüllung
           </h1>
 
           <img 
@@ -49,7 +49,7 @@ export function LegacyHero() {
             <div className="relative">
               <img 
                 src="/images/661cd99d29744_p202302soulplan-ebook-03-mockup3-sandra-hirsch-DcjGv6NS.png" 
-                alt="Seelenplan Report Preview" 
+                alt="Vorschau der Analyse" 
                 width={500}
                 height={379}
                 className="max-w-[280px] sm:max-w-[320px] w-full h-auto drop-shadow-2xl" 
@@ -78,8 +78,8 @@ export function LegacyHero() {
                </p>
                
                <div className="flex gap-4 items-center justify-center md:justify-start w-full opacity-60 grayscale hover:grayscale-0 transition-all mt-2">
-                 <img loading="lazy" src="/images/68d356ccca2be_arbitrary-digistore24-logo-BDbvcDHO.svg" width={150} height={24} className="h-4 w-auto" alt="Seelenplan Graphic" />
-                 <img loading="lazy" src="/images/69ba96f1dd87d_zahlungen-digistore1-D36OnSEp.png" width={763} height={351} className="h-6 w-auto" alt="Seelenplan Graphic" />
+                 <img loading="lazy" src="/images/68d356ccca2be_arbitrary-digistore24-logo-BDbvcDHO.svg" width={150} height={24} className="h-4 w-auto" alt="Grafik" />
+                 <img loading="lazy" src="/images/69ba96f1dd87d_zahlungen-digistore1-D36OnSEp.png" width={763} height={351} className="h-6 w-auto" alt="Grafik" />
                </div>
             </div>
           </div>
@@ -109,7 +109,7 @@ export function LegacyTestimonials() {
       <section className="py-20 bg-white">
          <div className="max-w-7xl mx-auto px-4 sm:px-6">
             <div className="text-center mb-16">
-               <SectionHeading level={2} align="center">Sandra Hirsch Seelenplan Erfahrungen</SectionHeading>
+               <SectionHeading level={2} align="center">Sandra Hirsch Erfahrungen mit der Analyse</SectionHeading>
                <p className="text-slate-600 mt-4 max-w-2xl mx-auto">
                  Danke an alle unsere werten KlientInnen 🙏 für euer Feedback! Schicke uns auch dein Feedback an <a href="mailto:support@me.jetzt" className="underline text-purple-600 hover:text-purple-800">support@me.jetzt</a>
                </p>
@@ -190,11 +190,11 @@ export function LegacyMethodik() {
       {/* 5. METHODIK & VIDEO */}
       <section className="py-20 bg-slate-50 relative overflow-hidden">
          <div className="max-w-7xl mx-auto px-4 sm:px-6 relative z-10 text-center">
-            <h2 className="font-serif text-3xl md:text-5xl lg:text-6xl leading-[1.1] font-light tracking-tight text-slate-900 mb-6">Was sind Seelenpläne?</h2>
+            <h2 className="font-serif text-3xl md:text-5xl lg:text-6xl leading-[1.1] font-light tracking-tight text-slate-900 mb-6">Was sind Analysen?</h2>
             
             <div className="max-w-4xl mx-auto text-left space-y-6 text-slate-600 text-[15px] sm:text-base md:text-lg leading-relaxed mb-16 px-4">
                <p>
-                  Ein Seelenplan ist eine Deutung deines vollständigen Geburtsnamens. Er dient der Selbstreflexion.
+                  Eine Analyse ist eine Deutung deines vollständigen Geburtsnamens. Sie dient der Selbstreflexion.
                </p>
             </div>
 
@@ -239,7 +239,7 @@ export function LegacyPotential() {
                
                {/* Card 1 */}
                <div className="bg-slate-50 p-8 md:p-12 rounded-3xl border border-slate-100 flex flex-col text-center shadow-sm">
-                  <img loading="lazy"   src="/images/633693404a9a1_koenigsweg-sacred-geometry-2-D5by-q_U.png" width={80} height={80} className="w-20 h-20 mx-auto mb-6 opacity-80"  alt="Seelenplan Graphic" />
+                  <img loading="lazy"   src="/images/633693404a9a1_koenigsweg-sacred-geometry-2-D5by-q_U.png" width={80} height={80} className="w-20 h-20 mx-auto mb-6 opacity-80"  alt="Grafik" />
                   <p className="text-slate-400 font-bold uppercase text-xs tracking-wider mb-2">Du bekommst Antwort auf die Frage</p>
                   <h3 className="font-serif text-2xl md:text-3xl lg:text-4xl leading-[1.2] font-light tracking-tight text-slate-900 mb-6 px-4">Was ist mein Lebenszweck?</h3>
                   <p className="text-slate-600 leading-relaxed text-sm md:text-base flex-grow text-left">
@@ -249,7 +249,7 @@ export function LegacyPotential() {
 
                {/* Card 2 */}
                <div className="bg-slate-50 p-8 md:p-12 rounded-3xl border border-slate-100 flex flex-col text-center shadow-sm">
-                  <img loading="lazy"   src="/images/6336934025b54_koenigsweg-sacred-geometry-4-BYdNy8fw.png" width={80} height={80} className="w-20 h-20 mx-auto mb-6 opacity-80"  alt="Seelenplan Graphic" />
+                  <img loading="lazy"   src="/images/6336934025b54_koenigsweg-sacred-geometry-4-BYdNy8fw.png" width={80} height={80} className="w-20 h-20 mx-auto mb-6 opacity-80"  alt="Grafik" />
                   <p className="text-slate-400 font-bold uppercase text-xs tracking-wider mb-2">Du bekommst Antwort auf die Frage</p>
                   <h3 className="font-serif text-2xl md:text-3xl lg:text-4xl leading-[1.2] font-light tracking-tight text-slate-900 mb-6 px-4">Wie kann ich Herausforderungen meistern?</h3>
                   <p className="text-slate-600 leading-relaxed text-sm md:text-base flex-grow text-left">
@@ -259,7 +259,7 @@ export function LegacyPotential() {
 
                {/* Card 3 */}
                <div className="bg-slate-50 p-8 md:p-12 rounded-3xl border border-slate-100 flex flex-col text-center shadow-sm">
-                  <img loading="lazy"   src="/images/6336933fa1654_koenigsweg-sacred-geometry-3-BRs6oY2l.png" width={80} height={80} className="w-20 h-20 mx-auto mb-6 opacity-80"  alt="Seelenplan Graphic" />
+                  <img loading="lazy"   src="/images/6336933fa1654_koenigsweg-sacred-geometry-3-BRs6oY2l.png" width={80} height={80} className="w-20 h-20 mx-auto mb-6 opacity-80"  alt="Grafik" />
                   <p className="text-slate-400 font-bold uppercase text-xs tracking-wider mb-2">Du bekommst Antwort auf die Frage</p>
                   <h3 className="font-serif text-2xl md:text-3xl lg:text-4xl leading-[1.2] font-light tracking-tight text-slate-900 mb-6 px-4">Was sind meine einzigartigen Geschenke?</h3>
                   <p className="text-slate-600 leading-relaxed text-sm md:text-base flex-grow text-left">
@@ -269,7 +269,7 @@ export function LegacyPotential() {
 
                {/* Card 4 */}
                <div className="bg-slate-50 p-8 md:p-12 rounded-3xl border border-slate-100 flex flex-col text-center shadow-sm">
-                  <img loading="lazy"   src="/images/6336933f222b6_koenigsweg-sacred-geometry-1-CjIgBa-I.png" width={80} height={80} className="w-20 h-20 mx-auto mb-6 opacity-80"  alt="Seelenplan Graphic" />
+                  <img loading="lazy"   src="/images/6336933f222b6_koenigsweg-sacred-geometry-1-CjIgBa-I.png" width={80} height={80} className="w-20 h-20 mx-auto mb-6 opacity-80"  alt="Grafik" />
                   <p className="text-slate-400 font-bold uppercase text-xs tracking-wider mb-2">Du bekommst Antwort auf die Frage</p>
                   <h3 className="font-serif text-2xl md:text-3xl lg:text-4xl leading-[1.2] font-light tracking-tight text-slate-900 mb-6 px-4">Was ist mein größtes Potential?</h3>
                   <p className="text-slate-600 leading-relaxed text-sm md:text-base flex-grow text-left">
@@ -391,8 +391,8 @@ export function LegacyCTA() {
             </div>
 
             <div className="pt-8 flex flex-col items-center justify-center opacity-60">
-               <img loading="lazy" src="/images/68d356ccca2be_arbitrary-digistore24-logo-BDbvcDHO.svg" width={150} height={24} className="h-4 w-auto mb-4" alt="Seelenplan Graphic" />
-               <img loading="lazy" src="/images/69ba96f1dd87d_zahlungen-digistore1-D36OnSEp.png" width={763} height={351} className="w-[200px] h-auto" alt="Seelenplan Graphic" />
+               <img loading="lazy" src="/images/68d356ccca2be_arbitrary-digistore24-logo-BDbvcDHO.svg" width={150} height={24} className="h-4 w-auto mb-4" alt="Grafik" />
+               <img loading="lazy" src="/images/69ba96f1dd87d_zahlungen-digistore1-D36OnSEp.png" width={763} height={351} className="w-[200px] h-auto" alt="Grafik" />
             </div>
          </div>
       </section>

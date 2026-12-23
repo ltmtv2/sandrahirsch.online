@@ -37,13 +37,13 @@ const ROUTES = [
     path: '/support',
     outfile: 'support/index.html',
     title: 'Support | Sandra Hirsch',
-    description: 'Support und Kontakt für Fragen zu deinem Seelenplan-Report.',
+    description: 'Support und Kontakt für Fragen zu deiner Analyse.',
   },
   {
     path: '/partner',
     outfile: 'partner/index.html',
     title: 'Partnerprogramm | Sandra Hirsch',
-    description: 'Informationen zum Partnerprogramm für den Seelenplan-Report.',
+    description: 'Informationen zum Partnerprogramm für die Analyse.',
   },
 ];
 

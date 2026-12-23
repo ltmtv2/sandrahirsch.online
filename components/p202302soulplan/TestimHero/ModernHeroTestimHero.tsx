@@ -41,7 +41,7 @@ export default function ModernHeroTestimHero({
     if (refParam === 'DeinWegWirdKlarer') {
       dynamicTitle = (
         <>
-          Mach sichtbar, was verborgen war: Dein Seelenplan bringt dir{" "}
+          Mach sichtbar, was verborgen war: Deine Analyse bringt dir{" "}
           <span className="text-transparent bg-clip-text bg-gradient-to-r from-purple-600 to-pink-500 italic">
             Ordnung und Klarheit
           </span>{" "}
@@ -148,14 +148,14 @@ export default function ModernHeroTestimHero({
          onClick={() => setPosterClicked(true)}
         >
          <img src="/images/p202302soulplan-wistia-preload-3ubDcfAN.jpg"
-          alt="Seelenplan Video Play"
+          alt="Video zur Analyse abspielen"
           className="absolute inset-0 w-full h-full object-cover transition-opacity duration-300 group-hover:opacity-90"
          />
         </div>
        ) : (
         <iframe
          src={loadHeroVideoImmediately ? SEELENPLAN_HERO_IFRAME_SRC : SEELENPLAN_HERO_POSTER_IFRAME_SRC}
-         title="Seelenplan Video"
+         title="Video zur Analyse"
          allow="autoplay; fullscreen"
          className="absolute inset-0 w-full h-full border-0"
         ></iframe>
@@ -167,7 +167,7 @@ export default function ModernHeroTestimHero({
        <p className="text-xs md:text-sm text-slate-700 font-medium leading-relaxed">
         Sandra Hirsch - die bekannteste{" "}
         <br className="hidden sm:block" />
-        Seelenplan Expertin in 🇩🇪🇦🇹🇨🇭 mit über 1000 persönlichen Auswertungen
+        Expertin für Analysen in 🇩🇪🇦🇹🇨🇭 mit über 1000 persönlichen Auswertungen
        </p>
       </div>
      </div>
@@ -258,7 +258,7 @@ export default function ModernHeroTestimHero({
       <div className="w-full max-w-[450px] sm:max-w-[520px] lg:max-w-[620px] flex items-center justify-center mb-0 relative z-0 mt-[20px] sm:mt-[10px] lg:mt-0 pt-2 sm:pt-0">
        <img 
         src="/images/661cd99d29744_p202302soulplan-ebook-03-mockup3-sandra-hirsch-DcjGv6NS.png" 
-        alt="Seelenplan Mockup" 
+        alt="Mockup der Analyse" 
         className="w-full h-auto drop-shadow-2xl scale-100 sm:scale-100 transform origin-bottom" 
        />
       </div>

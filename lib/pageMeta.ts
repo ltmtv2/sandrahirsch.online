@@ -44,14 +44,14 @@ export const PAGE_META: Record<AllowedPath, PageMeta> = {
   '/support': {
     path: '/support',
     title: 'Support | Sandra Hirsch',
-    description: 'Support und Kontakt für Fragen zu deinem Seelenplan-Report.',
+    description: 'Support und Kontakt für Fragen zu deiner Analyse.',
     ogImage: OG_IMAGE,
     ogImageAlt: OG_IMAGE_ALT,
   },
   '/partner': {
     path: '/partner',
     title: 'Partnerprogramm | Sandra Hirsch',
-    description: 'Informationen zum Partnerprogramm für den Seelenplan-Report.',
+    description: 'Informationen zum Partnerprogramm für die Analyse.',
     ogImage: OG_IMAGE,
     ogImageAlt: OG_IMAGE_ALT,
   },
