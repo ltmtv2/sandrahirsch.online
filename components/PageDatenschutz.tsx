@@ -22,7 +22,7 @@ export default function PageDatenschutz() {
       canonical.setAttribute('rel', 'canonical');
       document.head.appendChild(canonical);
     }
-    canonical.setAttribute('href', `${window.location.origin}/admin/datenschutz`);
+    canonical.setAttribute('href', 'https://sandrahirsch.online/admin/datenschutz');
 
     if (window.location.hash) {
       setTimeout(() => {
@@ -59,7 +59,7 @@ export default function PageDatenschutz() {
         </h1>
         <p className="mt-2 text-sm text-slate-500 font-medium">Stand: 14.10.2026</p>
 
-        {/* Teil 1: Allgemeine Datenschutzerklärung (Volltext aus https://start.me.jetzt/admin/datenschutz/) */}
+        {/* Teil 1: Allgemeine Datenschutzerklärung */}
         <section className="mt-10 border-b border-slate-200/80 pb-16">
           <h2 className="text-xl sm:text-2xl font-serif font-semibold text-slate-900 tracking-tight mb-2">
             Allgemeine Datenschutzerklärung
@@ -86,14 +86,12 @@ export default function PageDatenschutz() {
               <p>
                 Für den Besuch dieser Website und unsere übrigen Angebote gilt unsere vorstehende allgemeine
                 Datenschutzerklärung (sowie unter{' '}
-                <a
-                  href="https://me.jetzt/datenschutz"
-                  target="_blank"
-                  rel="noopener noreferrer"
+                <Link
+                  to="/admin/datenschutz"
                   className="text-purple-700 hover:text-purple-900 underline underline-offset-2 transition-colors"
                 >
-                  https://me.jetzt/datenschutz
-                </a>
+                  https://sandrahirsch.online/admin/datenschutz
+                </Link>
                 ). Sie bleibt vollständig gültig. Dieser Abschnitt ergänzt sie um die Verarbeitung im
                 Rahmen unserer Facebook-, Instagram- und WhatsApp-Kommunikation.
               </p>

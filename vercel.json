@@ -1,16 +1,4 @@
 {
-  "routes": [
-    { "handle": "filesystem" },
-    {
-      "src": "^/admin/(impressum|datenschutz|agb)/?$",
-      "dest": "/index.html"
-    },
-    {
-      "src": "/(.+)",
-      "status": 307,
-      "headers": {
-        "Location": "https://sandrahirsch.com/$1"
-      }
-    }
-  ]
+  "cleanUrls": true,
+  "trailingSlash": false
 }

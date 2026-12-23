@@ -21,7 +21,7 @@ export default function PageImpressum() {
       canonical.setAttribute('rel', 'canonical');
       document.head.appendChild(canonical);
     }
-    canonical.setAttribute('href', `${window.location.origin}/admin/impressum`);
+    canonical.setAttribute('href', 'https://sandrahirsch.online/admin/impressum');
 
     window.scrollTo(0, 0);
 

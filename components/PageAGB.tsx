@@ -21,7 +21,7 @@ export default function PageAGB() {
       canonical.setAttribute("rel", "canonical");
       document.head.appendChild(canonical);
     }
-    canonical.setAttribute("href", `${window.location.origin}/admin/agb`);
+    canonical.setAttribute("href", "https://sandrahirsch.online/admin/agb");
 
     window.scrollTo(0, 0);
 
@@ -49,7 +49,7 @@ export default function PageAGB() {
         <div className="mt-2 text-sm text-slate-500 font-medium">Stand: 2026</div>
 
         <div className="mt-10 space-y-10 text-base leading-relaxed text-slate-700">
-          {/* Inhalte aus me.jetzt/admin/agb/ */}
+          {/* AGB-Inhalte */}
           <section className="space-y-4 pt-4 border-t border-slate-100 first:border-t-0 first:pt-0">
           <h2 className="text-lg sm:text-xl font-semibold text-slate-900">1. Geltungsbereich und anwendbares Recht</h2>
           

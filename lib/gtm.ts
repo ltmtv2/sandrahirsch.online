@@ -4,16 +4,16 @@ export function normalizePath(pathname: string): string {
   return pathname.toLowerCase().replace(/\/+$/, '') || '/';
 }
 
-/** Homepage "/" only on seelenplan.me. */
+/** Homepage "/" on sandrahirsch.online. */
 export function isStartseitePath(pathname: string): boolean {
   const clean = normalizePath(pathname);
   return clean === '/' || clean === '/index.html' || clean === '/index.php';
 }
 
-/** Production hosts for seelenplan.me ONLY. */
+/** Production hosts for sandrahirsch.online. */
 export function isProductionHost(hostname: string): boolean {
   const host = hostname.toLowerCase();
-  return host === 'seelenplan.me' || host === 'www.seelenplan.me';
+  return host === 'sandrahirsch.online' || host === 'www.sandrahirsch.online';
 }
 
 export function pushToDataLayer(payload: Record<string, unknown>): void {
