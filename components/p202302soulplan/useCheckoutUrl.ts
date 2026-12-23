@@ -55,7 +55,7 @@ export function useCheckoutUrl(
 
   return useMemo(() => {
     const version = getSplitTestVersion();
-    const productId = productIdOverride || '510260/220079';
+    const productId = productIdOverride || '510260/259951';
     const activeVoucher = voucherOverride !== undefined ? voucherOverride : 'MINUS40';
 
     const targetParams = new URLSearchParams();
