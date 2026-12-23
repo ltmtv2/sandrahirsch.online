@@ -76,7 +76,7 @@ const SoulPlanPhilosophy: React.FC = () => {
           <div className="w-full lg:w-1/2">
             <div className="relative rounded-3xl overflow-hidden aspect-[4/3]">
               <img 
-                src="/images/64f03ccdd2aba_p202301soulplan-celestial-being-incarnation-cosmic-vibration-epic1-DNnZZkwZ.jpg"
+                src="/images/64f03ccdd2aba_p202301soulplan-celestial-being-cosmic-epic1-DNnZZkwZ.jpg"
                 alt="Aquarell einer Frau mit geschlossenen Augen in Violett und Rosa"
                 width={600}
                 height={450}

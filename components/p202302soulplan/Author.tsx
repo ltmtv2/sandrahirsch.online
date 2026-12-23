@@ -57,7 +57,7 @@ const Author: React.FC = () => {
               </p>
 
               <p>
-                Meine Arbeit verbindet sehr unterschiedliche Erfahrungsfelder: Polizei, Sterbebegleitung, Naturheilkunde, Sichtbarkeit, Mentoring, Körpererfahrung, Gemeinschaftsarbeit und die Verbindung zwischen Mensch und Tier.
+                Meine Arbeit verbindet sehr unterschiedliche Erfahrungsfelder: Polizei, Sichtbarkeit, Mentoring, Körpererfahrung, Gemeinschaftsarbeit und die Verbindung zwischen Mensch und Tier.
               </p>
               
               {/* Georg's Testimonial / Editorial Quote */}
@@ -79,14 +79,6 @@ const Author: React.FC = () => {
 
               <p>
                 Ich war <strong>Polizeibeamtin</strong> und habe dort gelernt, auch in angespannten Situationen klar, ruhig und präsent zu bleiben. Diese Erfahrung prägt meine Arbeit bis heute. Sie hat mir gezeigt, wie wichtig Klarheit, innere Stabilität und ein guter Blick für Menschen sind.
-              </p>
-
-              <p>
-                Später habe ich Menschen als ausgebildete <strong>Hospizbegleiterin</strong> auf ihrem letzten Lebensweg begleitet. Diese Arbeit hat meinen Blick auf das Leben, auf Übergänge und auf das Wesentliche stark geprägt.
-              </p>
-
-              <p>
-                Als <strong>Naturheilkundeberaterin</strong> habe ich Menschen auf ihrem Weg zu mehr körperlichem Wohlbefinden unterstützt. Dabei war für mich immer wichtig, den Menschen nicht nur über einzelne Symptome zu betrachten, sondern Körper, Seele und Lebenssituation gemeinsam wahrzunehmen.
               </p>
 
               <p>
@@ -145,7 +137,7 @@ const Author: React.FC = () => {
               </p>
 
               <p className="bg-purple-950/40 border-l-4 border-purple-400 p-6 rounded-r-xl text-slate-300">
-                Darum beginnt jede tiefere Zusammenarbeit mit mir mit einem persönlichen Seelenplan-Report. Er beschreibt Herausforderungen, Talente und Ziele, die nach dieser Methode zu deinem Geburtsnamen gehören. Du prüfst selbst, was davon auf dich zutrifft. Wer danach tiefer eintauchen möchte, kann diesen Weg in einem persönlichen Reading mit mir weiter erforschen.
+                Darum beginnt jede tiefere Zusammenarbeit mit mir mit einem persönlichen Seelenplan-Report. Er beschreibt Herausforderungen, Talente und Ziele, die nach dieser Methode zu deinem Geburtsnamen gehören. Du prüfst selbst, was davon auf dich zutrifft. Wer danach tiefer eintauchen möchte, kann diesen Weg in einem persönlichen Gespräch mit mir weiter erforschen.
               </p>
 
               {/* Signature Image */}

@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import { ChevronDown, ChevronUp } from 'lucide-react';
-import { motion, AnimatePresence } from 'motion/react';
+import { motion } from 'motion/react';
 import { isSoulplanChristmasPauseActiveNow } from '../../lib/soulplanChristmasPause';
 import { isSoulplanNewYearPauseActiveNow, SOULPLAN_NEWYEAR_FAQ } from '../../lib/soulplanNewYearPause';
 
@@ -91,10 +91,6 @@ const SoulPlanFAQ: React.FC = () => {
       a: "Nein. Der Seelenplan nutzt nur deinen Geburtsnamen. Human Design nutzt Datum, Uhrzeit und Ort deiner Geburt."
     },
     { 
-      q: "Ist das so wie ein Birthchart Reading?", 
-      a: "Nein. Ein Birthchart nutzt die Positionen der Planeten bei deiner Geburt. Der Seelenplan nutzt nur deinen Geburtsnamen."
-    },
-    { 
       q: "Wie wird mein Seelenplan Report zugestellt und gespeichert?", 
       a: (
         <>
@@ -142,25 +138,19 @@ const SoulPlanFAQ: React.FC = () => {
                   <ChevronDown className="text-slate-400 flex-shrink-0" />
                 </motion.div>
               </button>
-              <AnimatePresence initial={false}>
-                {isOpen && (
-                  <motion.div
-                    key="content"
-                    initial="collapsed"
-                    animate="open"
-                    exit="collapsed"
-                    variants={{
-                      open: { opacity: 1, height: "auto" },
-                      collapsed: { opacity: 0, height: 0 }
-                    }}
-                    transition={{ duration: 0.3, ease: [0.04, 0.62, 0.23, 0.98] }}
-                  >
-                    <div className="p-6 pt-0 text-slate-600 border-t border-slate-50 leading-relaxed text-sm">
-                      {faq.a}
-                    </div>
-                  </motion.div>
-                )}
-              </AnimatePresence>
+              <motion.div
+                initial={false}
+                animate={isOpen ? "open" : "collapsed"}
+                variants={{
+                  open: { opacity: 1, height: "auto" },
+                  collapsed: { opacity: 0, height: 0 }
+                }}
+                transition={{ duration: 0.3, ease: [0.04, 0.62, 0.23, 0.98] }}
+              >
+                <div className="p-6 pt-0 text-slate-600 border-t border-slate-50 leading-relaxed text-sm">
+                  {faq.a}
+                </div>
+              </motion.div>
             </div>
           )})}
         </div>

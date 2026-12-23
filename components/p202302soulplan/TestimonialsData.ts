@@ -72,7 +72,7 @@ export const testimonialImages = [
   // Tier 2: Aussagekräftige allgemeine Seelenplan-Erfahrungen
   "/images/675aedb8aea06_p202301soulplan-feedback-cori-Bz314OBx.png",
   "/images/67bfa96b309cc_p202301soulplan-feedback-vicky1-DaL-aoFN.jpg",
-  "/images/6566d7aa6bc81_p202301soulplan-feedback-palmira-reading-CyOqbVn-.jpg",
+  "/images/6566d7aa6bc81_p202301soulplan-feedback-palmira-CyOqbVn-.jpg",
   "/images/64e5b4f39d616_p202302soulread-testimonial-heidi-mail-_JzLavT9.jpg",
   "/images/67172595b0f8e_p202301soulplan-feedback-evon.jpg-B9HNM5Fg.jpg",
   "/images/646c37b6657c6_p202301soulplan-feedback-carina-volkmer-6UH-ceD7.jpg",

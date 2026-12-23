@@ -167,7 +167,7 @@ export default function ModernHeroTestimHero({
        <p className="text-xs md:text-sm text-slate-700 font-medium leading-relaxed">
         Sandra Hirsch - die bekannteste{" "}
         <br className="hidden sm:block" />
-        Seelenplan Expertin in 🇩🇪🇦🇹🇨🇭 mit über 1000 persönlichen Readings
+        Seelenplan Expertin in 🇩🇪🇦🇹🇨🇭 mit über 1000 persönlichen Auswertungen
        </p>
       </div>
      </div>

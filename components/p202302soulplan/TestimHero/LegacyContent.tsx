@@ -385,7 +385,7 @@ export function LegacyCTA() {
                 </p>
               ) : (
                 <p className="text-[13px] text-purple-950 font-medium leading-relaxed italic">
-                  "Weil ich mein großes Jubiläum von über <strong>1.000 Readings</strong> feiere, möchte ich diesen besonderen Meilenstein mit dir teilen. Sichere dir das Angebot jetzt und starte risikofrei!" ✨ <span className="font-semibold block mt-1 text-purple-700 not-italic">— Deine Sandra</span>
+                  "Weil ich mein großes Jubiläum von über <strong>1.000 Auswertungen</strong> feiere, möchte ich diesen besonderen Meilenstein mit dir teilen. Sichere dir das Angebot jetzt und starte risikofrei!" ✨ <span className="font-semibold block mt-1 text-purple-700 not-italic">— Deine Sandra</span>
                 </p>
               )}
             </div>
