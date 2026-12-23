@@ -200,12 +200,12 @@ export function LegacyMethodik() {
 
             <h2 className="font-serif text-3xl md:text-5xl lg:text-6xl leading-[1.1] font-light tracking-tight text-slate-900 mb-10">Was ist die Methodik?</h2>
             
-            <div className="max-w-4xl mx-auto rounded-3xl overflow-hidden shadow-2xl bg-black aspect-video mb-12">
+            <div className="max-w-[360px] mx-auto w-full rounded-3xl overflow-hidden shadow-2xl bg-black aspect-[9/16] mb-12">
                {/* Youtube Video */}
                <iframe 
                   loading="lazy"
                   className="w-full h-full" 
-                  src="https://www.youtube-nocookie.com/embed/XHJ2_j64cYU?controls=1&modestbranding=1" 
+                  src="https://www.youtube-nocookie.com/embed/XHJ2_j64cYU?controls=1&modestbranding=1&cc_load_policy=0" 
                   allowFullScreen 
                   title="Methodology Video" 
                />
