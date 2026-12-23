@@ -61,7 +61,7 @@ export default function PagePartner() {
 
         <section className="mt-10 border-t border-slate-200/80 pt-6 space-y-3">
           <h2 className="text-lg sm:text-xl font-serif font-semibold text-slate-900 tracking-tight">
-            ME Soul Plan Report
+            ME Analyse
           </h2>
           <p className="text-base leading-relaxed text-slate-700">
             Typ: Initialprodukt (wenn deine Leads später Kernprodukte kaufen, wirst du auch entlohnt).
@@ -70,7 +70,7 @@ export default function PagePartner() {
             Provision: 60% / ca. 13€ netto, plus Lifetime-Provision auf Kernprodukte, die im Funnel beworben werden.
           </p>
           <p className="text-base leading-relaxed text-slate-700">
-            Der Seelenplan-Report wird manuell von Sandra Hirsch anhand des Geburtsnamens erstellt und als PDF zugeschickt.
+            Die Analyse wird manuell von Sandra Hirsch anhand des Geburtsnamens erstellt und als PDF zugeschickt.
             Laut Digistore24 Steuer- und Provisionsrechner:{' '}
             <a href={DIGISTORE_CALCULATOR} target="_blank" rel="noopener noreferrer" className="text-purple-700 hover:text-purple-900 underline underline-offset-2 break-all">
               {DIGISTORE_CALCULATOR}
@@ -80,7 +80,7 @@ export default function PagePartner() {
 
         <section className="mt-10 border-t border-slate-200/80 pt-6 space-y-3">
           <h2 className="text-lg sm:text-xl font-serif font-semibold text-slate-900 tracking-tight">
-            Mit Bewerbung vom Soul Plan Report Geld verdienen
+            Mit Bewerbung der Analyse Geld verdienen
           </h2>
           <p className="text-base leading-relaxed text-slate-700">Nach diesen 3 einfachen Schritten:</p>
           <ol className="list-decimal pl-5 space-y-2 text-base leading-relaxed text-slate-700">

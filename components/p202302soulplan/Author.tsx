@@ -27,7 +27,7 @@ const Author: React.FC = () => {
               
               <div className="absolute bottom-0 left-0 right-0 p-6 sm:p-8">
                 <p className="text-white font-serif text-2xl sm:text-3xl mb-1">Sandra</p>
-                <p className="text-purple-400 font-medium tracking-wide uppercase text-xs sm:text-sm mb-4">Certified Seelenplan Practitioner</p>
+                <p className="text-purple-400 font-medium tracking-wide uppercase text-xs sm:text-sm mb-4">Zertifizierte Analyse-Praktikerin</p>
                 <div className="h-1 w-12 bg-purple-500 rounded-full" />
               </div>
             </div>
@@ -40,7 +40,7 @@ const Author: React.FC = () => {
                 </div>
                 <p className="font-bold text-base sm:text-lg leading-tight">Zertifiziert</p>
               </div>
-              <p className="text-[10px] sm:text-xs text-slate-500 leading-relaxed">Certified Seelenplan Practitioner</p>
+              <p className="text-[10px] sm:text-xs text-slate-500 leading-relaxed">Zertifizierte Analyse-Praktikerin</p>
             </div>
           </div>
 
@@ -121,7 +121,7 @@ const Author: React.FC = () => {
               </p>
 
               <p>
-                Viele Menschen kommen zu mir, weil sie ihren Seelenplan besser verstehen möchten. Im Seelenplan-Report wird sichtbar, welche Herausforderungen, Talente und Ziele im Geburtsnamen angelegt sind und wie sich diese Themen im eigenen Leben zeigen können.
+                Viele Menschen kommen zu mir, weil sie ihre Analyse besser verstehen möchten. In der Analyse wird sichtbar, welche Herausforderungen, Talente und Ziele im Geburtsnamen angelegt sind und wie sich diese Themen im eigenen Leben zeigen können.
               </p>
 
               <p>
@@ -137,7 +137,7 @@ const Author: React.FC = () => {
               </p>
 
               <p className="bg-purple-950/40 border-l-4 border-purple-400 p-6 rounded-r-xl text-slate-300">
-                Darum beginnt jede tiefere Zusammenarbeit mit mir mit einem persönlichen Seelenplan-Report. Er beschreibt Herausforderungen, Talente und Ziele, die nach dieser Methode zu deinem Geburtsnamen gehören. Du prüfst selbst, was davon auf dich zutrifft. Wer danach tiefer eintauchen möchte, kann diesen Weg in einem persönlichen Gespräch mit mir weiter erforschen.
+                Darum beginnt jede tiefere Zusammenarbeit mit mir mit einer persönlichen Analyse. Sie beschreibt Herausforderungen, Talente und Ziele, die nach dieser Methode zu deinem Geburtsnamen gehören. Du prüfst selbst, was davon auf dich zutrifft. Wer danach tiefer eintauchen möchte, kann diesen Weg in einem persönlichen Gespräch mit mir weiter erforschen.
               </p>
 
               {/* Signature Image */}
@@ -162,7 +162,7 @@ const Author: React.FC = () => {
                 </div>
                 <div>
                   <h4 className="text-white font-bold text-sm">Zertifiziert</h4>
-                  <p className="text-xs text-slate-500">Seelenplan Practitioner</p>
+                  <p className="text-xs text-slate-500">Analyse-Praktikerin</p>
                 </div>
               </div>
               

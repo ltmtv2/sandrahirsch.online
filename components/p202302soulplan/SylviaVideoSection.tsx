@@ -67,7 +67,7 @@ export default function SylviaVideoSection({
                 </span>
               </p>
               <p className="text-base sm:text-lg text-slate-600 leading-relaxed">
-                Tauche ein in das persönliche Seelenplan Reading mit Sandra Hirsch und erfahre, wie dein Seelenplan dir Klarheit, Orientierung und tiefe Erkenntnis schenkt.
+                Tauche ein in die persönliche Analyse mit Sandra Hirsch und erfahre, wie deine Analyse dir Klarheit, Orientierung und tiefe Erkenntnis schenkt.
               </p>
             </>
           ) : (
@@ -80,7 +80,7 @@ export default function SylviaVideoSection({
                 den ich so lange nicht sehen konnte.
               </p>
               <p className="text-base sm:text-lg text-slate-600 leading-relaxed">
-                Mein Seelenplan hat mir geholfen, mein Leben aus einer völlig neuen Sicht zu betrachten.
+                Meine Analyse hat mir geholfen, mein Leben aus einer völlig neuen Sicht zu betrachten.
               </p>
             </>
           )}
@@ -104,7 +104,7 @@ export default function SylviaVideoSection({
               <iframe
                 key={`iframe-${mediaId}`}
                 src={`https://fast.wistia.net/embed/iframe/${mediaId}?videoFoam=true`}
-                title={`${partnerName} Video – Persönliches Seelenplan Reading Erfahrung`}
+                title={`${partnerName} Video – Persönliche Analyse Erfahrung`}
                 allow="autoplay; fullscreen"
                 allowFullScreen
                 frameBorder="0"

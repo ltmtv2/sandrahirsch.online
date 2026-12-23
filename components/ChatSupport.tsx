@@ -9,7 +9,7 @@ interface ChatSupportProps {
 }
 
 export default function ChatSupport({
-  productName = "Seelenplan™ Report",
+  productName = "deine Analyse",
   whatsappMessage,
   emailSubject,
   emailBody,

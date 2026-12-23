@@ -5,13 +5,13 @@ export type HeroVariant = 'V5TitleSchluessel';
 export const HERO_VARIANTS: HeroVariant[] = ['V5TitleSchluessel'];
 
 export const HERO_TITLES_TEXT: Record<HeroVariant, string> = {
-  V5TitleSchluessel: 'Dein Seelenplan – der Schlüssel zu Liebe, Freude und Erfüllung',
+  V5TitleSchluessel: 'Deine Analyse – der Schlüssel zu Liebe, Freude und Erfüllung',
 };
 
 export const HERO_TITLES_JSX: Record<HeroVariant, React.ReactNode> = {
   V5TitleSchluessel: (
     <>
-      Dein Seelenplan – der Schlüssel zu{' '}
+      Deine Analyse – der Schlüssel zu{' '}
       <span className="text-transparent bg-clip-text bg-gradient-to-r from-amber-500 via-pink-500 to-rose-500 italic">
         Liebe, Freude und Erfüllung
       </span>

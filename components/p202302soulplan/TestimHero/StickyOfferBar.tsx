@@ -52,25 +52,25 @@ export default function StickyOfferBar({ isSylvia: isSylviaProp, isStefan: isSte
             <span className="flex flex-col sm:flex-row items-end sm:items-center gap-0.5 sm:gap-2 text-slate-200 truncate font-normal">
               {isSylvia ? (
                 <>
-                  <span className="hidden sm:inline text-white">Seelenplan Report Gutschein für Sylvias Community</span>
+                  <span className="hidden sm:inline text-white">Analyse-Gutschein für Sylvias Community</span>
                   <span className="flex flex-col sm:hidden text-right leading-tight pb-0.5 text-[10px] text-white font-normal">
-                    <span>Seelenplan Report Gutschein</span>
+                    <span>Analyse-Gutschein</span>
                     <span>für Sylvias Community</span>
                   </span>
                 </>
               ) : isStefan ? (
                 <>
-                  <span className="hidden sm:inline text-white">Seelenplan Report Gutschein für Stefans Community</span>
+                  <span className="hidden sm:inline text-white">Analyse-Gutschein für Stefans Community</span>
                   <span className="flex flex-col sm:hidden text-right leading-tight pb-0.5 text-[10px] text-white font-normal">
-                    <span>Seelenplan Report Gutschein</span>
+                    <span>Analyse-Gutschein</span>
                     <span>für Stefans Community</span>
                   </span>
                 </>
               ) : (
                 <>
-                  <span className="hidden sm:inline text-white">🎉 1.000 Readings Jubiläum! Spare heute 40€.</span>
+                  <span className="hidden sm:inline text-white">🎉 1.000 Auswertungen Jubiläum! Spare heute 40€.</span>
                   <span className="flex flex-col sm:hidden text-right leading-tight pb-0.5 text-[10px] text-white font-normal">
-                    <span>1.000 Readings Jubiläum!</span>
+                    <span>1.000 Auswertungen Jubiläum!</span>
                     <span>🎉 Spare heute 40€</span>
                   </span>
                 </>

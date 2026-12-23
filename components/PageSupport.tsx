@@ -32,7 +32,7 @@ export default function PageSupport() {
         </h1>
         <div className="mt-6 space-y-4 text-base leading-relaxed text-slate-700">
           <p>
-            Du hast eine Frage zu deiner Bestellung, zum Seelenplan-Report oder zum Ablauf? Schreib uns über das Formular.
+            Du hast eine Frage zu deiner Bestellung, zu deiner Analyse oder zum Ablauf? Schreib uns über das Formular.
             Wir sehen uns dein Anliegen persönlich an und melden uns so schnell wie möglich.
           </p>
           <p>

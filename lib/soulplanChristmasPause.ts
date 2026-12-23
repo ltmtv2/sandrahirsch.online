@@ -23,18 +23,18 @@ export function berlinParts(nowMs: number): { month: number; day: number; hour: 
 
 export const SOULPLAN_CHRISTMAS_PAUSE_TITLE = 'Weihnachtspause am 24. & 25. Dezember';
 export const SOULPLAN_CHRISTMAS_PAUSE_BODY =
-  'Du kannst deinen persönlichen Seelenplan weiterhin jederzeit bestellen. Alle Bestellungen ab dem 23.12. werden direkt nach Weihnachten erstellt und am 26.12. ab ca. 09:00 Uhr (MEZ) per E-Mail ausgeliefert.';
+  'Du kannst deine persönliche Analyse weiterhin jederzeit bestellen. Alle Bestellungen ab dem 23.12. werden direkt nach Weihnachten erstellt und am 26.12. ab ca. 09:00 Uhr (MEZ) per E-Mail ausgeliefert.';
 
 export const SOULPLAN_CHRISTMAS_DELIVERY_HEADING =
   'Weihnachtslieferung am 26.12. ab ca. 09:00 Uhr (MEZ)';
 export const SOULPLAN_CHRISTMAS_DELIVERY_BODY =
-  'Dein Seelenplan Report wird von Sandra persönlich erstellt. Bestellungen ab dem 23.12. entstehen direkt nach Weihnachten und kommen am 26.12. ab ca. 09:00 Uhr (MEZ) per E-Mail.';
+  'Deine Analyse wird von Sandra persönlich erstellt. Bestellungen ab dem 23.12. entstehen direkt nach Weihnachten und kommen am 26.12. ab ca. 09:00 Uhr (MEZ) per E-Mail.';
 export const SOULPLAN_CHRISTMAS_DELIVERY_SHORT =
   'Weihnachtslieferung am 26.12. ab ca. 09:00 Uhr (MEZ)';
 
 export const SOULPLAN_DEFAULT_DELIVERY_HEADING = 'Lieferung binnen 24h';
 export const SOULPLAN_DEFAULT_DELIVERY_BODY =
-  'Dein Seelenplan Report wird nach Zahlung binnen 24h von Sandra persönlich erstellt und an die Email Adresse mit der gekauft wurde verschickt.';
+  'Deine Analyse wird nach Zahlung binnen 24h von Sandra persönlich erstellt und an die Email Adresse mit der gekauft wurde verschickt.';
 
 /**
  * Vite replaces this identifier. True for local builds and Vercel preview,
@@ -122,7 +122,7 @@ export function soulplanDeliveryHeading(nowMs?: number): string {
 }
 
 export function soulplanDeliveryBody(nowMs?: number): string {
-  if (isNewYear(soulplanChristmasPauseNowMs(nowMs))) return 'Dein Seelenplan Report wird von Sandra persönlich erstellt. Bestellungen ab dem 30.12. entstehen direkt nach Neujahr und kommen am 02.01. ab ca. 09:00 Uhr (MEZ) per E-Mail.';
+  if (isNewYear(soulplanChristmasPauseNowMs(nowMs))) return 'Deine Analyse wird von Sandra persönlich erstellt. Bestellungen ab dem 30.12. entstehen direkt nach Neujahr und kommen am 02.01. ab ca. 09:00 Uhr (MEZ) per E-Mail.';
   return isSoulplanChristmasPauseActiveNow(nowMs)
     ? SOULPLAN_CHRISTMAS_DELIVERY_BODY
     : SOULPLAN_DEFAULT_DELIVERY_BODY;

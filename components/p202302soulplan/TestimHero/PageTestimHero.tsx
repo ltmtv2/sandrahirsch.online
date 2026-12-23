@@ -76,7 +76,7 @@ export default function PageTestimHero({ version }: { version?: string }) {
           <SectionMarker id="about" name="Author & Profil">
             <Author />
           </SectionMarker>
-          <SectionMarker id="potential" name="Die 4 Seelenfragen">
+          <SectionMarker id="potential" name="Die 4 Fragen">
             <LegacyPotential />
           </SectionMarker>
           <SectionMarker id="philosophie" name="Philosophie">
@@ -85,7 +85,7 @@ export default function PageTestimHero({ version }: { version?: string }) {
           <SectionMarker id="bonus" name="Content & CTA">
             <LegacyBonus />
           </SectionMarker>
-          <SectionMarker id="methodik" name="Was sind Seelenpläne?">
+          <SectionMarker id="methodik" name="Was sind Analysen?">
             <LegacyMethodik />
           </SectionMarker>
           <SectionMarker id="lieferung" name="Lieferung binnen 24h">
