@@ -1,25 +1,16 @@
 import { isProductionHost } from './gtm.ts';
+import { holidayBannerById, isHolidayBannerVisible } from '../config/holidayBanners.ts';
 
 /**
  * Christmas delivery pause for the Soul Plan report (p202302soulplan).
- * December is CET (UTC+1 / MEZ). The window is inclusive at the start
- * and exclusive at the end:
- *   jedes Jahr 23.12. 00:00 → 26.12. 09:00 (Europe/Berlin)
+ * Visibility comes from config/holidayBanners.ts (Europe/Berlin, inclusive).
  *
- * Comparisons use UTC milliseconds from Date.parse, so Node and the
- * browser agree without locale or timezone conversion.
+ * Comparisons use Europe/Berlin wall-clock parts, so Node and the
+ * browser agree without locale conversion.
  */
-/** Yearly windows, evaluated in Europe/Berlin wall-clock time (no fixed years). */
-export const SOULPLAN_CHRISTMAS_PAUSE_START = '23.12. 00:00 (Europe/Berlin, jedes Jahr)';
-export const SOULPLAN_CHRISTMAS_PAUSE_END = '26.12. 09:00 (Europe/Berlin, jedes Jahr)';
-
-export function berlinParts(nowMs: number): { month: number; day: number; hour: number } {
-  const parts = new Intl.DateTimeFormat('en-GB', {
-    timeZone: 'Europe/Berlin', month: 'numeric', day: 'numeric', hour: 'numeric', hourCycle: 'h23',
-  }).formatToParts(new Date(nowMs));
-  const get = (t: string) => Number(parts.find((p) => p.type === t)?.value ?? '0');
-  return { month: get('month'), day: get('day'), hour: get('hour') };
-}
+const christmasBanner = holidayBannerById('christmas');
+export const SOULPLAN_CHRISTMAS_PAUSE_START = `${christmasBanner.showFrom} (Europe/Berlin)`;
+export const SOULPLAN_CHRISTMAS_PAUSE_END = `${christmasBanner.showUntil} (Europe/Berlin)`;
 
 export const SOULPLAN_CHRISTMAS_PAUSE_TITLE = 'Weihnachtspause am 24. & 25. Dezember';
 export const SOULPLAN_CHRISTMAS_PAUSE_BODY =
@@ -42,11 +33,9 @@ export const SOULPLAN_DEFAULT_DELIVERY_BODY =
  */
 declare const __SOULPLAN_ALLOW_CHRISTMAS_PAUSE_OVERRIDE__: boolean;
 
-/** Inclusive start, exclusive end. */
+/** Inclusive start and end from the central holiday banner config. */
 export function isSoulplanChristmasPauseActive(nowMs: number): boolean {
-  const { month, day, hour } = berlinParts(nowMs);
-  if (month !== 12) return false;
-  return day === 23 || day === 24 || day === 25 || (day === 26 && hour < 9);
+  return isHolidayBannerVisible('christmas', nowMs);
 }
 
 export function soulplanChristmasPauseBuildAllowsOverride(): boolean {
@@ -133,10 +122,7 @@ export function resetSoulplanChristmasPauseClockCache(): void {
   cachedClientNowMs = null;
 }
 
-/** New Year window (every year): 30.12. 00:00 – 02.01. 09:00 Europe/Berlin. */
+/** New Year window from the central holiday banner config (Europe/Berlin). */
 export function isNewYear(nowMs: number): boolean {
-  const { month, day, hour } = berlinParts(nowMs);
-  if (month === 12) return day === 30 || day === 31;
-  if (month === 1) return day === 1 || (day === 2 && hour < 9);
-  return false;
+  return isHolidayBannerVisible('newYear', nowMs);
 }
