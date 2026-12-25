@@ -10,6 +10,7 @@ import {
  * Returns null outside the Berlin window so the page stays unchanged.
  * The clock is read during render (not in an effect) to avoid a flash
  * and to keep server and client markup aligned.
+ * Business rule: only 24.12. is a non-working day; banners must disappear by 25.12. 00:00.
  */
 export default function ChristmasPauseNotice() {
   if (!isSoulplanChristmasPauseActiveNow()) return null;

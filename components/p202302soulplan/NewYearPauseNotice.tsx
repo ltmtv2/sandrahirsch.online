@@ -5,7 +5,10 @@ import {
   SOULPLAN_NEWYEAR_PAUSE_TITLE,
 } from '../../lib/soulplanNewYearPause';
 
-/** Calm top notice, only visible inside the New Year pause window. */
+/**
+ * Calm top notice, only visible inside the New Year pause window.
+ * The clock is read during render (not in an effect) to avoid a flash.
+ */
 export default function NewYearPauseNotice() {
   if (!isSoulplanNewYearPauseActiveNow()) return null;
   return (
